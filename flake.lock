@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795234589,
-        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "lastModified": 1795761588,
+        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
         "type": "github"
       },
       "original": {
@@ -19,11 +19,11 @@
     "nvim-treesitter": {
       "flake": false,
       "locked": {
-        "lastModified": 1795272915,
-        "narHash": "sha256-30qOzooNxnslxwWZ1nNo59beAn5FVOCutBNLkvd1uzI=",
+        "lastModified": 1795950455,
+        "narHash": "sha256-CiUsdOB1TKCWjyty9PgYO6EPoI3erox+zudpY4iZBm8=",
         "owner": "nvim-treesitter",
         "repo": "nvim-treesitter",
-        "rev": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b",
+        "rev": "ff9ed1238a7ddc18bdce65b5ef94e62b441fb5f1",
         "type": "github"
       },
       "original": {
